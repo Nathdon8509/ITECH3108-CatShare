@@ -1,0 +1,26 @@
+body {
+	
+	background-image: url("./catimages.jpg");
+	/*background-repeat: no-repeat;*/
+	background-attachment: fixed;
+	color: white;
+	font-size: 20px;
+	font-family: sans-serif;
+}
+ #list_of_links div {
+	background-color: #700C03;
+	width: 30%;
+	margin-left: 10%;
+	margin-top: 40px;
+	border-radius: 20%;
+	padding: 40px;
+	color: white;
+	font-family: sans-serif;
+	font-size: 20px;
+}
+
+#create_link_button {
+	font-size: 20px;
+	
+}
+
